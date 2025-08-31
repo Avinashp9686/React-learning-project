@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/Avinashp9686/React-learning-project.git/static/css/main.76aec624.css",
+    "main.js": "/Avinashp9686/React-learning-project.git/static/js/main.c676b209.js",
+    "static/js/453.ed3810f9.chunk.js": "/Avinashp9686/React-learning-project.git/static/js/453.ed3810f9.chunk.js",
+    "index.html": "/Avinashp9686/React-learning-project.git/index.html",
+    "main.76aec624.css.map": "/Avinashp9686/React-learning-project.git/static/css/main.76aec624.css.map",
+    "main.c676b209.js.map": "/Avinashp9686/React-learning-project.git/static/js/main.c676b209.js.map",
+    "453.ed3810f9.chunk.js.map": "/Avinashp9686/React-learning-project.git/static/js/453.ed3810f9.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.76aec624.css",
+    "static/js/main.c676b209.js"
+  ]
+}
